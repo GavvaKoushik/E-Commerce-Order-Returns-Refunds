@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Eligible_Item_Refund__c</fullName>
+    <formula>IF(
+  ISPICKVAL(Inspection_Outcome__c, &quot;Resalable&quot;),
+  BLANKVALUE(Approved_Quantity__c, 0) * Unit_Price__c,
+  0
+)</formula>
+    <formulaTreatBlanksAs>BlankAsZero</formulaTreatBlanksAs>
+    <label>Eligible Item Refund</label>
+    <precision>18</precision>
+    <required>false</required>
+    <scale>2</scale>
+    <trackTrending>false</trackTrending>
+    <type>Currency</type>
+</CustomField>

@@ -1,0 +1,47 @@
+=== Test Results
+TEST NAME                                                      OUTCOME  MESSAGE  RUNTIME (MS)
+─────────────────────────────────────────────────────────────  ───────  ───────  ────────────
+ReturnPolicyServiceTest.readsStandardPolicyThreshold           Pass              53          
+ReturnPolicyServiceTest.rejectsMissingPolicy                   Pass              12          
+ReturnItemValidatorTest.bulkItemsAreValidated                  Pass              1546        
+ReturnItemValidatorTest.bulkUpdateRejectsInvalidQuantity       Pass              2795        
+ReturnItemValidatorTest.excessiveQuantityIsRejected            Pass              66          
+ReturnItemValidatorTest.validQuantityIsAccepted                Pass              109         
+ReturnItemValidatorTest.validatesAsAnotherUser                 Pass              1170        
+ReturnFollowUpQueueableTest.createsFollowUpTask                Pass              393         
+ReturnRequestServiceTest.findsRequestsAndCalculatesTotal       Pass              364         
+WarehouseAccessTest.warehouseCanInspectButCannotEditUnitPrice  Pass              234         
+WarehouseAccessTest.warehouseUpdatesInspectionButNotPrice      Pass              484         
+ReturnEligibilityRuleTest.checksQuantityAndInspection          Pass              24          
+
+
+=== Apex Code Coverage by Class
+CLASSES                    PERCENT  UNCOVERED LINES
+─────────────────────────  ───────  ───────────────
+ReturnItemTrigger          100%                    
+ReturnItemValidator        100%                    
+ReturnRequestService       100%                    
+ReturnFollowUpQueueable    95%      13             
+ReturnPolicyService        100%                    
+BaseReturnEligibilityRule  0%                      
+QuantityEligibilityRule    100%                    
+InspectionEligibilityRule  100%                    
+
+
+
+
+=== Test Summary
+NAME                 VALUE                                                           
+───────────────────  ────────────────────────────────────────────────────────────────
+Outcome              Passed                                                          
+Tests Ran            12                                                              
+Pass Rate            100%                                                            
+Fail Rate            0%                                                              
+Skip Rate            0%                                                              
+Test Run Id          707ak00002L0hy4                                                 
+Test Setup Time      0 ms                                                            
+Test Execution Time  7250 ms                                                         
+Test Total Time      7250 ms                                                         
+Org Id               00Dak00001OPgqmEAD                                              
+Username             gavvakowsiklakshmiramniranjan.23.cse.b8393f57be5b@agentforce.com
+Org Wide Coverage    85%                                                             

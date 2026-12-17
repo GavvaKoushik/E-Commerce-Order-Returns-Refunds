@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Total_Eligible_Refund__c</fullName>
+    <label>Total Eligible Refund</label>
+    <summarizedField>Return_Item__c.Eligible_Item_Refund__c</summarizedField>
+    <summaryForeignKey>Return_Item__c.Return_Request__c</summaryForeignKey>
+    <summaryOperation>sum</summaryOperation>
+    <trackHistory>false</trackHistory>
+    <trackTrending>false</trackTrending>
+    <type>Summary</type>
+</CustomField>

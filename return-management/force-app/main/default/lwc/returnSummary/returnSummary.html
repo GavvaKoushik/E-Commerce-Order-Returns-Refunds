@@ -1,0 +1,16 @@
+<template>
+    <lightning-card title="Return Summary" icon-name="standard:orders">
+        <div class="slds-p-horizontal_small">
+            <template lwc:if={record.data}>
+                <dl class="slds-list_horizontal slds-wrap">
+                    <dt class="slds-item_label slds-truncate">Status</dt><dd class="slds-item_detail">{status}</dd>
+                    <dt class="slds-item_label slds-truncate">Order reference</dt><dd class="slds-item_detail">{orderReference}</dd>
+                    <dt class="slds-item_label slds-truncate">Eligible refund</dt><dd class="slds-item_detail"><lightning-formatted-number value={refund} format-style="currency" currency-code="USD"></lightning-formatted-number></dd>
+                    <dt class="slds-item_label slds-truncate">Return items</dt><dd class="slds-item_detail">{itemCount}</dd>
+                </dl>
+                <p class="slds-m-top_small">{nextAction}</p>
+            </template>
+            <template lwc:if={hasError}><p role="alert">Some return details are unavailable. Check your access or refresh the page.</p></template>
+        </div>
+    </lightning-card>
+</template>

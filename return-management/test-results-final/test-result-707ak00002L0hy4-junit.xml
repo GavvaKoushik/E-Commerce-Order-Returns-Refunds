@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuites>
+    <testsuite name="force.apex" timestamp="2026-12-17T03:02:11.000Z" hostname="https://orgfarm-1112efd552-dev-ed.develop.my.salesforce.com" tests="12" failures="0"  errors="0"  time="7.25">
+        <properties>
+            <property name="outcome" value="Successful"/>
+            <property name="testsRan" value="12"/>
+            <property name="passing" value="12"/>
+            <property name="failing" value="0"/>
+            <property name="skipped" value="0"/>
+            <property name="passRate" value="100%"/>
+            <property name="failRate" value="0%"/>
+            <property name="testStartTime" value="Thu Dec 17 2026 8:32:11 AM"/>
+            <property name="testSetupTimeInMs" value="0"/>
+            <property name="testExecutionTime" value="7.25 s"/>
+            <property name="testTotalTime" value="7.25 s"/>
+            <property name="commandTime" value="0.45 s"/>
+            <property name="hostname" value="https://orgfarm-1112efd552-dev-ed.develop.my.salesforce.com"/>
+            <property name="orgId" value="00Dak00001OPgqmEAD"/>
+            <property name="username" value="gavvakowsiklakshmiramniranjan.23.cse.b8393f57be5b@agentforce.com"/>
+            <property name="testRunId" value="707ak00002L0hy4"/>
+            <property name="userId" value="005ak00000n3fgjAAA"/>
+            <property name="coveredLines" value="60"/>
+            <property name="testRunCoverage" value="98%"/>
+            <property name="orgWideCoverage" value="85%"/>
+        </properties>
+        <testcase name="readsStandardPolicyThreshold" classname="ReturnPolicyServiceTest" time="0.05">
+        </testcase>
+        <testcase name="rejectsMissingPolicy" classname="ReturnPolicyServiceTest" time="0.01">
+        </testcase>
+        <testcase name="bulkItemsAreValidated" classname="ReturnItemValidatorTest" time="1.55">
+        </testcase>
+        <testcase name="bulkUpdateRejectsInvalidQuantity" classname="ReturnItemValidatorTest" time="2.79">
+        </testcase>
+        <testcase name="excessiveQuantityIsRejected" classname="ReturnItemValidatorTest" time="0.07">
+        </testcase>
+        <testcase name="validQuantityIsAccepted" classname="ReturnItemValidatorTest" time="0.11">
+        </testcase>
+        <testcase name="validatesAsAnotherUser" classname="ReturnItemValidatorTest" time="1.17">
+        </testcase>
+        <testcase name="createsFollowUpTask" classname="ReturnFollowUpQueueableTest" time="0.39">
+        </testcase>
+        <testcase name="findsRequestsAndCalculatesTotal" classname="ReturnRequestServiceTest" time="0.36">
+        </testcase>
+        <testcase name="warehouseCanInspectButCannotEditUnitPrice" classname="WarehouseAccessTest" time="0.23">
+        </testcase>
+        <testcase name="warehouseUpdatesInspectionButNotPrice" classname="WarehouseAccessTest" time="0.48">
+        </testcase>
+        <testcase name="checksQuantityAndInspection" classname="ReturnEligibilityRuleTest" time="0.02">
+        </testcase>
+    </testsuite>
+</testsuites>
